@@ -1,0 +1,117 @@
+body {
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  background-image: url(pexels-emrecan-2079438.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column; /* staplar text + boxar vertikalt */
+  justify-content: space-between; /* sprider ut text och boxar */
+}
+
+.rubrik {
+  text-align: center;
+  margin-top: 50px; /* justera om du vill ha mer eller mindre ned från toppen */
+  font-size: 4rem;
+  color: white;
+  font-style: italic;
+}
+
+.flex-container {
+  display: flex;
+  justify-content: space-around; /* sprider boxarna jämnt horisontellt */
+  margin-bottom: 50px; /* flyttar hela raden upp lite om du vill */
+}
+
+.box {
+  background-color: rgba(251, 249, 234, 0.9);
+  padding: 20px 40px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.container {
+  display: flex;
+  justify-content: center; /* sprider boxarna jämnt horisontellt */
+  flex-wrap: wrap; /* flyttar ner boxar till nästa rad om skärmen är för smal */
+  gap: 20px; /* lite luft runt */
+  padding: 50px;
+}
+
+.boxbild {
+  background-color: rgba(251, 249, 234, 0.9);
+  width: 200px; /* bredd på boxen */
+  height: 250px; /* höjd på boxen */
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column; /* staplar bild + text */
+  align-items: center; /* centrerar innehållet horisontellt */
+  justify-content: center; /* centrerar innehållet vertikalt */
+  margin: 20px; /* avstånd mellan boxarna */
+  text-align: center;
+  overflow: hidden;
+  text-align: center;
+  display: grid;
+  grid-template-columns: repeat(4, 1 fr);
+  gap: 20px;
+}
+
+.boxbild img {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px 10px 0 0; /* rundade hörn upptill */
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.boxbild p {
+  margin: 8px;
+  font-size: 16px;
+}
+
+.bakgrundsbox {
+  background-color: black;
+  width: 1100px; /* bredd på boxen */
+  height: 500px; /* höjd på boxen */
+  border-radius: 10px;
+  display: flex;
+  align-items: center; /* centrerar innehållet vertikalt */
+  justify-content: center; /* centrerar innehållet horisontellt */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  font-style: italic;
+}
+
+.Tillbakaknapp {
+  text-decoration: none;
+  color: #ffd700;
+  border: 1px solid black; /* Svart ram runt texten */
+  padding: 5px 10px; /* Lite utrymme mellan texten och ramen */
+  display: inline-block; /* Gör att boxen bara är så stor som texten */
+  border-radius: 4px;
+  background-color: black;
+}
+
+.text {
+  display: flex;
+  flex-direction: column; /* gör att justify-content styr vertikal placering */
+  justify-content: flex-start; /* flytta uppåt */
+  align-items: center; /* centrera horisontellt */
+  width: 40vw;
+  height: 50vh;
+  text-align: center;
+  line-height: 0.5;
+  font-size: 1.5rem;
+  color: #ffd700;
+  padding-top: 10px; /* lite extra utrymme från toppen */
+}
